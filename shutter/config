@@ -1,0 +1,5 @@
+NAME=shutter
+PORT=4050
+HOST=`echo $(hostname)`
+USER=root
+
