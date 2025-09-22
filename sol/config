@@ -1,0 +1,4 @@
+NAME=sol
+PORT=4052
+HOST=xf16idc-bb-sol2
+USER=root

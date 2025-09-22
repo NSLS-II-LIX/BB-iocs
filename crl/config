@@ -1,0 +1,5 @@
+NAME=crl
+PORT=4050
+HOST=xf16idc-bb-crl
+#USER=softioc
+USER=root
